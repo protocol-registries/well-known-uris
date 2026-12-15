@@ -4,7 +4,22 @@ This repository's issues list manages requests to add and change entries in the 
 
 Your [Expert](https://tools.ietf.org/html/rfc8126#section-4.6) is currently [@mnot](https://github.com/mnot).
 
-## Making a Request
+## When to Register
+
+Registration is _not_ a way to propose something for standardisation; we **strongly** recommend engaging with a broader community (e.g., through the IETF [DISPATCH](https://wiki.ietf.org/en/group/dispatch) process or the W3C [Incubation](https://www.w3.org/guide/incubation.html) process before registration.
+
+In general, it's appropriate to request registration when your document is stable and ready for wider review. The relevant stage depends on the type of document:
+
+* If your reference is an IETF Internet-Draft, the normal time to request registration is around the same time you request other reviews; e.g., Working Group Last Call or IETF Last Call. If you are unsure about your use of well-known URIs, request registration earlier. Note that if you do not request registration here, IANA will do so as part of their process. 
+
+* If your reference is an Independent Submission Internet-Draft, request registration _after_ the ISE accepts your document onto the stream. 
+
+* If your reference is in another standards body, a provisional registration can be made before the document is finalised, becoming permanent once it is published (if appropriate). If the body is a 
+[recognised SDO](https://www.iana.org/assignments/iesg-recognized-organizations/iesg-recognized-organizations.xhtml#organizations), you can request early allocation of a permanent registration instead.
+
+* If your reference is from an Open Source project, community group or commercial entity, a request can be made once your document becomes public, but anticipatory requests are discouraged, and may be refused or delayed.
+
+## Making a Registration Request
 
 To request registration of a new well-known URI (or a change to an existing one), you can:
 
@@ -37,19 +52,11 @@ As per [IANA guidelines](https://www.rfc-editor.org/rfc/rfc8126.html#section-9.6
 
 ### Suitable Specification References
 
-This registry requires a stable reference for a specification document. Publication by a recognised open standards body is preferred; however, publication by established Open Source projects (i.e., those that demonstrate a community that's commited to ongoing support), community and commercial organisations are also accepted, provided that they have a reasonable plan to promote specification stability.
+This registry requires a stable reference for a specification document. Publication by a recognised open standards body is preferred; however, publication by established Open Source projects (i.e., those that demonstrate a community that's committed to ongoing support), community and commercial organisations are also accepted, provided that they have a reasonable plan to promote specification stability.
 
 Specifications that are hosted on single-purpose Web sites or GitHub repositories are not eligible for registration unless they demonstrate significant deployment and/or community buy-in. In particular, single-owner GitHub repositories are not suitable specification references.
 
 The specification document must define the registered value as a well-known URI. Requests to register terms specified for other purposes will be rejected.
 
-## When to Register
 
-Generally, a registration request should be made when your document is mature enough for wide review. Registration is _not_ a way to propose something for standardisation; we **strongly** recommend engaging with a broader community (e.g., through the IETF [DISPATCH](https://wiki.ietf.org/en/group/dispatch) process or the W3C [Incubation](https://www.w3.org/guide/incubation.html) process before registration.
-
-If your reference is an Internet-Draft, the normal time to request registration is around the same time you request other reviews; e.g., Working Group Last Call or IETF Last Call. If you are unsure about your use of well-known URIs, request registration earlier. Note that if you do not request registration here, IANA will do so as part of their process. 
-
-If your reference is in another standards body, a provisional registration can be made before the document is finalised, becoming permanent once it is published (if appropriate).
-
-If your reference is from an Open Source project, community or commerical group, a request can be made once your document becomes public, but anticipatory requests are discouraged, and may be refused or delayed.
 
