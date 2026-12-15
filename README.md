@@ -27,6 +27,8 @@ Examples of requests for names that are likely to be rejected (unless made by a 
 * Names beginning with `ai`, `agent`, or similar terms, due to the broad interest in these concepts.
 * Names that might mislead readers (e.g., a name used by another organisation, or a name incorporating `standard` when it does not have that status).
 
+If you intend to register several well-known URIs, consider registering a single value and using structure under that. For example, instead of `example-foo-bar.json` and `example-foo-baz.json`, consider registering just `example-foo`, and using `example-foo/bar.json` and `example-foo/baz.json`. Remember, you control the entire name space under your value - use it!
+
 ### Choosing the Right Status
 
 Values defined by standards-defined specifications will have a status of "permanent"; most others will have a status of "provisional." See the [guidance](https://www.rfc-editor.org/rfc/rfc8615.html#section-3.1) for details. Note that we use [this list](https://www.iana.org/assignments/iesg-recognized-organizations/iesg-recognized-organizations.xhtml#organizations) to determine what is a recognised standards organisation.
