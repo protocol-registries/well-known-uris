@@ -54,9 +54,11 @@ As per [IANA guidelines](https://www.rfc-editor.org/rfc/rfc8126.html#section-9.6
 
 ### Suitable Specification References
 
-This registry requires a stable reference for a specification document. Publication by a recognised open standards body is preferred; however, publication by established Open Source projects (i.e., those that demonstrate a community that's committed to ongoing support), community and commercial organisations are also accepted, provided that they have a reasonable plan to promote specification stability.
+This registry requires a stable reference for a specification document. Publication by a recognised open standards body is preferred. Publication by an established Open Source project (a community committed to ongoing support), or by a community or commercial organisation, is also accepted.
 
-Specifications that are hosted on single-purpose Web sites or GitHub repositories are not eligible for registration unless they demonstrate significant deployment and/or community buy-in. In particular, single-owner GitHub repositories are not suitable specification references.
+A reference is stable when a given version of the document stays available at its URL, the content at that URL doesn't change in ways that affect implementers (editorial fixes aside), and the publisher has a reasonable plan to keep it that way. Changes appear as a new version at a new URL.
+
+References maintained by a single person, such as a personal site or a repository with one maintainer, are not eligible unless they demonstrate significant deployment and/or community buy-in. Please say who maintains the reference.
 
 The specification document must define the registered value as a well-known URI. Requests to register terms specified for other purposes will be rejected.
 
