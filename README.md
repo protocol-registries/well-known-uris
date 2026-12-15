@@ -2,7 +2,7 @@
 
 This repository's issues list manages requests to add and change entries in the [well-known URI IANA registry](https://www.iana.org/assignments/well-known-uris/). Please note our [contribution terms](.github/CONTRIBUTING.md).
 
-Your [Expert](https://tools.ietf.org/html/rfc8126#section-4.6) is currently [@mnot](https://github.com/mnot).
+Your [Expert](https://tools.ietf.org/html/rfc8126#section-5) is currently [@mnot](https://github.com/mnot).
 
 ## When to Register
 
@@ -34,7 +34,7 @@ Once approved, your request will be incorporated into the IANA registry, whereup
 
 ### Choosing a Name
 
-Per [RFC 8615](https://www.rfc-editor.org/rfc/rfc8615.html#section-3), "Registered names for a specific application SHOULD be correspondingly precise; "squatting" on generic terms is not encouraged." Therefore, a request to register a common name that has not seen broad community discussion and support is likely to be result in a recommendation to either choose a more specific name (e.g., with a prefix identifying the registering organisation) or to engage in a community discussion first.
+Per [RFC 8615](https://www.rfc-editor.org/rfc/rfc8615.html#section-3), "Registered names for a specific application SHOULD be correspondingly precise; "squatting" on generic terms is not encouraged." Therefore, a request to register a common name that has not seen broad community discussion and support is likely to result in a recommendation to either choose a more specific name (e.g., with a prefix identifying the registering organisation) or to engage in a community discussion first.
 
 Examples of requests for names that are likely to be rejected (unless made by a recognised standards organisation) include:
 
