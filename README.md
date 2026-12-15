@@ -21,6 +21,8 @@ In general, it's appropriate to request registration when your document is stabl
 
 ## Making a Registration Request
 
+Before you file, check your request against the [registration checklist](CHECKLIST.md).
+
 To request registration of a new well-known URI (or a change to an existing one), you can:
 
 * [File an issue](https://github.com/protocol-registries/well-known-uris/issues/new/choose) (preferred), or
